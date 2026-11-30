@@ -1,6 +1,6 @@
 ---
 name: coding-guidelines
-description: Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria.
+description: Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria, or when creating pull requests.
 ---
 
 # Coding Guidelines
