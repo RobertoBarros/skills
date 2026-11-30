@@ -33,7 +33,8 @@ A break in the middle is allowed when you planned it and can undo it.
 
 ### Redesign From First Principles
 
-- Prefer extending the existing design when it can satisfy the request correctly.
+- Prefer extending the existing design when it can satisfy the request cleanly and correctly.
+- Don't bolt on a feature that fights the existing design. If fitting it cleanly requires a refactor, stop before implementing and propose the refactor first.
 - Redesign only when explicitly requested or necessary for correctness. In that case, consider what you would have built with the requirement present from the start, and deliver only the necessary changes in pieces.
 
 ## 2. Implementation
