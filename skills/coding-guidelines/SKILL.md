@@ -133,6 +133,8 @@ in local environment configuration.
 
 ### Test Behavior, Not Implementation
 
+- Write only unit and integration tests that validate business rules and meaningful functional behavior.
+- Avoid testing trivial UI details, such as text, visual elements, or styles, unless they are governed by business rules.
 - The test calls the code the way its user does and checks the result that user would see.
 - If the test would still pass when every function returned nothing, throw it out.
 
